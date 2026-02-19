@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Descubre Destinos, Culturas y Aventuras</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: linear-gradient(to right, #0077b6, #00b4d8);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        nav {
+            background-color: #023e8a;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0077b6;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        footer {
+            background-color: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌍 Descubre Destinos, Culturas y Aventuras</h1>
+    <p>Explora el mundo desde un solo lugar</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#destinos">Destinos</a>
+</nav>
+
+<section id="inicio">
+    <h2>Introducción</h2>
+    <p>
+        Esta página web fue creada con el propósito de compartir información interesante 
+        y útil sobre diferentes países y ciudades del mundo. Nuestro objetivo es ofrecer 
+        un espacio donde los usuarios puedan aprender, informarse y disfrutar del contenido presentado.
+    </p>
+</section>
+
+<section id="objetivos">
+    <h2>Objetivos</h2>
+    <ul>
+        <li>Presentar información sobre diferentes países y ciudades.</li>
+        <li>Dar a conocer culturas, tradiciones y costumbres.</li>
+        <li>Inspirar a los lectores a viajar y explorar.</li>
+        <li>Ofrecer contenido claro y fácil de comprender.</li>
+    </ul>
+</section>
+
+<section id="destinos">
+    <h2>Destinos Destacados</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://source.unsplash.com/400x300/?paris" alt="París">
+            <div class="card-content">
+                <h3>París, Francia</h3>
+                <p>Conocida como la ciudad del amor, famosa por la Torre Eiffel y su rica cultura artística.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/400x300/?tokyo" alt="Tokio">
+            <div class="card-content">
+                <h3>Tokio, Japón</h3>
+                <p>Una ciudad que combina tradición y modernidad con tecnología avanzada y templos históricos.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://source.unsplash.com/400x300/?newyork" alt="Nueva York">
+            <div class="card-content">
+                <h3>Nueva York, EE.UU.</h3>
+                <p>La ciudad que nunca duerme, famosa por Times Square, la Estatua de la Libertad y Broadway.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Descubre Destinos, Culturas y Aventuras | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
